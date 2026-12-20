@@ -1,0 +1,26 @@
+# Documents and submission archives
+*.pdf
+*.zip
+backup_submission/
+
+# Private notes and local settings
+notes/
+tools/title_page_local.py
+docs/
+
+# Datasets
+dataset_raw/
+dataset/
+data_split/
+
+# Trained models
+*.keras
+*.h5
+
+# Environment and generated files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+logs_smoke/
+main.executed.ipynb
